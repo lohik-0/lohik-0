@@ -24,6 +24,3 @@
 Curious and motivated, I enjoy combining technical innovation with real-world impact.  
 My exchange at UM is a great opportunity to explore new approaches to engineering and broaden my international perspective.
 
----
-
-> _“Engineering is about turning ideas into real solutions.”_ ⚙️
